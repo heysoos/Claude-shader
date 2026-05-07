@@ -1,0 +1,6 @@
+# TouchDesigner auto-save backups
+Backup/
+Main.[0-9]*.toe
+
+# Local Claude Code settings
+.claude/settings.local.json
